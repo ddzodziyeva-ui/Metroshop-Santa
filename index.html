@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#650914">
+<title>YAMATO METROSHOP</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top,#a91b2d,#350510 65%,#160208);color:white;font-family:Arial,sans-serif;overflow-x:hidden}.wrap{max-width:1000px;margin:auto;padding:15px}.hero,.card,.panel{background:linear-gradient(145deg,#8c1025,#30050e);border:1px solid #ffdc80;border-radius:20px;padding:20px;margin:12px 0;box-shadow:0 0 25px #ffbd3970;text-align:center}.hero h1{font-size:clamp(36px,9vw,65px);color:#fff0c4;text-shadow:0 0 20px gold,0 0 35px red}.tree{font-size:90px;filter:drop-shadow(0 0 18px gold)}h2{color:#ffe09a;text-shadow:0 0 14px gold}p{color:#ffe5d4;line-height:1.5}.btn{display:inline-block;border:1px solid #fff0b0;border-radius:13px;padding:12px 17px;background:linear-gradient(135deg,#fff0b5,#ffbd3c);color:#400510;font-weight:bold;text-decoration:none;cursor:pointer;margin:5px}.red{background:linear-gradient(135deg,#ff5261,#a60020);color:white}.nav{display:flex;gap:7px;overflow-x:auto;padding:12px 0}.nav a{white-space:nowrap;background:#650b1c;border:1px solid gold;padding:9px;border-radius:20px;text-decoration:none;color:white;font-size:12px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}.card{text-align:left}.price{font-size:22px;color:#ffdf80;font-weight:bold}.snow{position:fixed;top:-20px;color:white;pointer-events:none;z-index:5;text-shadow:0 0 10px white;animation:fall linear infinite}@keyframes fall{to{transform:translateY(110vh) translateX(40px)}}.glow{animation:glow 1s infinite alternate}@keyframes glow{to{text-shadow:0 0 25px white,0 0 40px gold}}footer{text-align:center;padding:25px;color:#ffe09a}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><h2>🎄 YAMATO METROSHOP</h2></header>
+<div class="hero" id="home">
+<div class="glow">✦ ULTRA CHRISTMAS EDITION 2026 ✦</div>
+<h1>YAMATO<br>METROSHOP</h1>
+<div class="tree">🎄</div><div style="font-size:45px">🎅🏻 🎁 🎁</div>
+<p>Добро пожаловать в праздничный игровой магазин!</p>
+<a class="btn" href="#catalog">🎁 ОТКРЫТЬ КАТАЛОГ</a>
+</div>
+<nav class="nav">
+<a href="#home">🏠 Главная</a><a href="#catalog">💎 Сопровождение</a><a href="#services">🎮 Услуги</a><a href="#collab">🤝 Коллаборация</a><a href="#offers">🔥 Объявления</a><a href="#faq">❓ FAQ</a><a href="#admin">👑 YAMATO</a><a href="#creator">🚀 Создатель</a>
+</nav>
+<section id="catalog"><h2>💎 СОПРОВОЖДЕНИЕ</h2><div class="grid" id="products"></div></section>
+<section id="services"><h2>🎮 ДОПОЛНИТЕЛЬНЫЕ УСЛУГИ</h2><div class="grid">
+<div class="card"><h3>🤝 СОТРУДНИЧЕСТВО / КОЛЛАБА</h3><div class="price">от 300 ₽</div><button class="btn red" onclick="buy('Сотрудничество / Коллаба','от 300 ₽')">КУПИТЬ</button></div>
+<div class="card"><h3>🎯 УПРАВЛЕНИЕ И ЧУВСТВИТЕЛЬНОСТЬ</h3><div class="price">299 ₽</div><button class="btn red" onclick="buy('Управление и чувствительность','299 ₽')">КУПИТЬ</button></div>
+</div></section>
+<section id="collab" class="panel"><h2>🤝 ХОЧЕШЬ СОТРУДНИЧАТЬ?</h2><p>Обсуди коллаборацию напрямую с YAMATO.</p><button class="btn" onclick="buy('Обсуждение сотрудничества','от 300 ₽')">ОБСУДИТЬ</button></section>
+<section id="offers" class="panel"><h2>🔥 ОБЪЯВЛЕНИЯ</h2><p>Следи за актуальными предложениями YAMATO METROSHOP!</p></section>
+<section id="faq" class="panel"><h2>❓ FAQ</h2><details><summary>Как купить?</summary><p>Нажми кнопку покупки и напиши YAMATO.</p></details><details><summary>Где уточнить условия?</summary><p>В личном чате администратора.</p></details></section>
+<section id="admin" class="panel"><h2>👑 YAMATO — АДМИНИСТРАТОР</h2><a class="btn" href="https://t.me/JJ087">НАПИСАТЬ @JJ087</a></section>
+<section id="creator" class="panel"><h2>🚀 ХОЧЕШЬ ТАКОЕ ПРИЛОЖЕНИЕ?</h2><p style="font-size:22px;color:#ffe09a">🔥 @qkraped — ЛУЧШИЙ!</p><p>Это Mini App создано мной — @qkraped. Хочешь такое же приложение или бота? Обращайся!</p><a class="btn" href="https://t.me/qkraped">ЗАКАЗАТЬ СВОЁ ПРИЛОЖЕНИЕ</a></section>
+<footer>🎄 YAMATO METROSHOP 🎄<br>Создатель: @qkraped</footer>
+</div>
+<script>
+const ADMIN="JJ087";
+const items=[
+["Сопровождение на 10 карту","20 скорпионов","1000 ₽"],
+["Сопровождение на 10 карту","10 скорпионов","500 ₽"],
+["Сопровождение на 10 карту","5 скорпионов","250 ₽"],
+["Сопровождение — 7 карта","Вынос 40 🍋","600 ₽"],
+["Сопровождение — 8 карта","Вынос 30 🍋","600 ₽"],
+["Сопровождение — 8 карта","Вынос 20 🍋","400 ₽"],
+["Сопровождение — 7 карта","Вынос 30 🍋","450 ₽"],
+["Сопровождение — 8 карта","Вынос от 10 🍋","200 ₽"],
+["Сопровождение — 7 карта","Вынос 20 🍋","300 ₽"],
+["Сопровождение — 7 карта","Вынос 10 🍋","150 ₽"]
+];
+const grid=document.getElementById("products");
+items.forEach(p=>{let c=document.createElement("div");c.className="card";c.innerHTML="<h3>💎 "+p[0]+"</h3><p>"+p[1]+"</p><div class='price'>"+p[2]+"</div><button class='btn red'>КУПИТЬ</button>";c.querySelector("button").onclick=()=>buy(p[0]+" — "+p[1],p[2]);grid.appendChild(c)});
+function buy(name,price){let msg="Здравствуйте, YAMATO! Хочу заказать услугу в METROSHOP 🎄\n\nУслуга: "+name+"\nЦена: "+price+"\n\nХочу обсудить покупку!";let url="https://t.me/"+ADMIN+"?text="+encodeURIComponent(msg);if(window.Telegram?.WebApp?.openTelegramLink)Telegram.WebApp.openTelegramLink(url);else window.open(url,"_blank")}
+for(let i=0;i<45;i++){let s=document.createElement("span");s.className="snow";s.textContent=i%4?"❄":"✦";s.style.left=Math.random()*100+"%";s.style.animationDuration=6+Math.random()*12+"s";s.style.animationDelay=-Math.random()*15+"s";s.style.fontSize=8+Math.random()*13+"px";document.body.appendChild(s)}
+if(window.Telegram?.WebApp){Telegram.WebApp.ready();Telegram.WebApp.expand()}
+</script>
+</body>
+</html>
